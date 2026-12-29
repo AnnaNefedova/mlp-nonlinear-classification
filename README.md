@@ -4,6 +4,22 @@
 
 An experimental investigation of how activation functions, target encodings, and perturbations to learned parameters affect multilayer perceptrons on a nonlinear classification problem.
 
+**[Visual report — all charts](RESULTS.md)** · [Research notebook](research.ipynb) · [Experiment data](results/)
+
+## Research questions
+
+How do activation functions and target encoding affect the learned nonlinear decision boundaries? How sensitive are the trained models to changes in selected weights and biases? The study compares four MLP configurations and examines both predictive quality and the shapes of their learned boundaries.
+
+## Selected visual results
+
+![Decision boundaries across four original MLP configurations](figures/decision-boundaries.png)
+
+The two ordinal-target models learn concentric boundaries much more successfully in the original configurations. Differences in learning-rate settings limit direct causal interpretation; a matched-rate sensitivity experiment is also included.
+
+![Accuracy as individual weights or biases are perturbed](figures/parameter-sensitivity.png)
+
+Perturbing a selected output bias can dramatically change accuracy. This illustrates sensitivity to model parameters without claiming that the entire network is robust or fragile. [Full visual report](RESULTS.md).
+
 ## Research design
 
 - Generated **750 synthetic 2D observations** from three non-overlapping concentric classes.
@@ -35,9 +51,16 @@ A matched-learning-rate experiment (0.001 for all configurations, three initiali
 
 ## Repository structure
 
+- [RESULTS.md](RESULTS.md) — full visual report and interpretation.
+- [figures/](figures/) — standalone PNG figures.
+
 - [research.ipynb](research.ipynb) — complete runnable notebook with data generation, metrics, plots, experiments and interpretation.
 - [results/](results/) — baseline comparison, bias and weight sensitivity sweeps, matched-rate seed results and summary.
 - [requirements.txt](requirements.txt) — tested environment.
+
+## View the project
+
+Start with the images in this README or open the [visual report](RESULTS.md) to browse all figures. The notebook is the reproducible code-and-analysis artifact; GitHub normally renders it as a notebook. If the notebook opens as raw JSON or its preview fails, use the standalone visual report or open the notebook in Jupyter.
 
 ## Run locally
 
