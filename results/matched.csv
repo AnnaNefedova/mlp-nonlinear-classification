@@ -1,0 +1,13 @@
+Model,Seed,Test accuracy
+tanh | ordinal,42,0.9866666666666667
+tanh | ordinal,7,0.9777777777777777
+tanh | ordinal,2026,1.0
+ReLU | ordinal,42,0.9822222222222222
+ReLU | ordinal,7,0.9822222222222222
+ReLU | ordinal,2026,0.9822222222222222
+tanh | one-hot,42,0.49777777777777776
+tanh | one-hot,7,0.40444444444444444
+tanh | one-hot,2026,0.3422222222222222
+ReLU | one-hot,42,0.7555555555555555
+ReLU | one-hot,7,0.8488888888888889
+ReLU | one-hot,2026,0.8
